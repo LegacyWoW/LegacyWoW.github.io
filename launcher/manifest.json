@@ -1,0 +1,25 @@
+{
+  "launcherVersion": "2.4.0.0",
+  "launcherDriveId": "1EYZmLC9nome3kjxjO3S2ReFSw-5HJ83s",
+  "launcherSha256": "REPLACE_WITH_64_CHARACTER_SHA256",
+  "patches": [
+    {
+      "name": "patch-4.mpq",
+      "driveId": "1oXBWvZTFplzbgqfxLDkNoqa1i_Z3L4Ln",
+      "sha256": "REPLACE_WITH_64_CHARACTER_SHA256",
+      "sizeBytes": 0
+    },
+    {
+      "name": "patch-5.mpq",
+      "driveId": "1dUScm_6ZB29EE26PUIC31S32XmxBtqwf",
+      "sha256": "REPLACE_WITH_64_CHARACTER_SHA256",
+      "sizeBytes": 0
+    },
+    {
+      "name": "patch-y.mpq",
+      "driveId": "1MJPmWA8uvIgn3o0PZ9QtvTdRu6h-cAdR",
+      "sha256": "REPLACE_WITH_64_CHARACTER_SHA256",
+      "sizeBytes": 0
+    }
+  ]
+}
